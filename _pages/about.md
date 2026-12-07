@@ -15,6 +15,7 @@ Computer Systems; Computer Architecture; AI Systems; AI Architecture
 
 Preprints
 ======
+1. Puru Sharma, Gary Yipeng Goh, **Bin Gao**, Milica Djuric-Jovicic, Djordje Jevdjic, "[True Random Numbers as a Free By-Product of Routine DNA Sequencing](https://arxiv.org/abs/2612.06012)", arXiv preprint arXiv:2612.06012, 2026.
 1. Qingyun Zou, **Bin Gao**, Chunlin Tian, Wenju Zhao, Mingjia Fan, Zhou Wang, Weng-Fai Wong, Bingsheng He, Tulika Mitra, "[SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection](https://arxiv.org/abs/2611.39330)", arXiv preprint arXiv:2611.39330, 2026.
 1. Aritra Bagchi, **Bin Gao**, James Spall, Jakub Pietrak, Weng-Fai Wong, Tulika Mitra, "[Rethinking KV Caching for LLM Decode: Free-Space Optical KV Regeneration for Reduction of Memory Traffic](https://arxiv.org/abs/2611.19279)", arXiv preprint arXiv:2611.19279, 2026.
 1. Aditya Anirudh Jonnalagadda, Rohan Juneja, Pranav Dangi, Agasthi Haputhanthri, Wenshuo Yue, Aritra Bagchi, **Bin Gao**, Anurag Agrawal, Tulika Mitra, "[SPLASH: Co-Designing Flash-Aware Sparse Attention with a Virtualized HBM-HBF Hierarchy](https://arxiv.org/abs/2609.23816)", arXiv preprint arXiv:2609.23816, 2026.
