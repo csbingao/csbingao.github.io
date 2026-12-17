@@ -20,13 +20,13 @@ Preprints
 1. Aritra Bagchi, **Bin Gao**, James Spall, Jakub Pietrak, Weng-Fai Wong, Tulika Mitra, "[Rethinking KV Caching for LLM Decode: Free-Space Optical KV Regeneration for Reduction of Memory Traffic](https://arxiv.org/abs/2611.19279)", arXiv preprint arXiv:2611.19279, 2026.
 1. Aditya Anirudh Jonnalagadda, Rohan Juneja, Pranav Dangi, Agasthi Haputhanthri, Wenshuo Yue, Aritra Bagchi, **Bin Gao**, Anurag Agrawal, Tulika Mitra, "[SPLASH: Co-Designing Flash-Aware Sparse Attention with a Virtualized HBM-HBF Hierarchy](https://arxiv.org/abs/2609.23816)", arXiv preprint arXiv:2609.23816, 2026.
 1. **Bin Gao**, Anuj Gautam, Aritra Bagchi, Yunkai Liang, Wentao Li, Ronghui Zhu, Zhi Zhou, Yancan Mao, Xiao Yan, Xin He, Qingyun Zou, Wenshuo Yue, Dan Chen, Zhanglu Yan, Fei Xu, Huize Li, Weijie Wang, Tao Ouyang, Tulika Mitra, "[Physical AI: A Survey of Models, Learning, Systems, and Open Challenges](https://arxiv.org/abs/2610.21171)", arXiv preprint arXiv:2610.21171, 2026.
-1. Zou Qingyun, **Bin Gao**, Wenju Zhao, Weng-Fai Wong, Bingsheng He, Tulika Mitra, "[ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference](https://arxiv.org/abs/2610.08444)", arXiv preprint arXiv:2610.08444, 2026.
 1. Zou Qingyun, **Bin Gao**, Zhuobin Huang, Weng-Fai Wong, Tulika Mitra, Bingsheng He, "[ECO: Energy-Oriented Configuration Optimization for Attention FFN Disaggregated LLM Serving](https://arxiv.org/abs/2610.08373)", arXiv preprint arXiv:2610.08373, 2026.
 
 
 Publications 
 ======
 (<sup>✉</sup> indicates the corresponding author, \* indicates the co-first author.)
+1. Zou Qingyun, **Bin Gao<sup>✉</sup>**, Wenju Zhao, Weng-Fai Wong, Bingsheng He, Tulika Mitra, "[ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference](https://arxiv.org/abs/2610.08444)", in the Proceedings of International Conference on Learning Representations (ICLR), San Francisco, CA, US, 2027.
 1. Huize Li, Zhaoying Li, **Bin Gao**, Dan Chen, Pengcheng Yao, Tulika Mitra, "[ASADI: Accelerating Long-Context Sparse Attention using Robust Diagonal-Based In-Situ Computing](https://csbingao.github.io/)", IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026.
 1. Zhuoyan Bai\*, **Bin Gao**\*, Fei Xu, Hanyu Zhao, Zhi Zhou, Weng-Fai Wong, "[FairCache: Demystifying Cache-Induced Unfairness in Multi-Tenant Large Language Model Serving](www.csbingao.github.io)", IEEE Transactions on Parallel and Distributed Systems (TPDS), 2026.
 1. Junlong Zhu\*, **Bin Gao**\*, Beichen Ning, Xiangyu Yao, Sha Liao, Lihui Feng, Chengyun Wu, Qiao Li, Jason Xue, "[NPC: Neighbor Position Co-Aware Read Voltage Calibration for Reliable 3D NAND Flash](https://csbingao.github.io/)", IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026.
