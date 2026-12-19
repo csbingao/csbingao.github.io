@@ -15,6 +15,7 @@ Computer Systems; Computer Architecture; AI Systems; AI Architecture
 
 Preprints
 ======
+1. Puru Sharma, Gary Yipeng Goh, **Bin Gao**, Zhangyuan Lin, Deepak Sharma, Weng-Fai Wong, "[Mid-strand anchors reduce sequencing coverage in DNA data storage without sacrificing density](https://doi.org/10.64898/2026.12.14.773921)", bioRxiv preprint, 2026.
 1. Puru Sharma, Gary Yipeng Goh, **Bin Gao**, Milica Djuric-Jovicic, Djordje Jevdjic, "[True Random Numbers as a Free By-Product of Routine DNA Sequencing](https://arxiv.org/abs/2612.06012)", arXiv preprint arXiv:2612.06012, 2026.
 1. Qingyun Zou, **Bin Gao**, Chunlin Tian, Wenju Zhao, Mingjia Fan, Zhou Wang, Weng-Fai Wong, Bingsheng He, Tulika Mitra, "[SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection](https://arxiv.org/abs/2611.39330)", arXiv preprint arXiv:2611.39330, 2026.
 1. Aritra Bagchi, **Bin Gao**, James Spall, Jakub Pietrak, Weng-Fai Wong, Tulika Mitra, "[Rethinking KV Caching for LLM Decode: Free-Space Optical KV Regeneration for Reduction of Memory Traffic](https://arxiv.org/abs/2611.19279)", arXiv preprint arXiv:2611.19279, 2026.
@@ -52,7 +53,9 @@ SparrowSNN: A Hardware/software Co-design for Energy Efficient Low Power Applica
 1. **Bin Gao**, Zhi Zhou, Fangming Liu, Fei Xu, Bo Li, "[An Online Framework for Joint Network Selection and Service Placement in Mobile Edge Computing](https://ieeexplore.ieee.org/abstract/document/9373980/)", IEEE Transaction on Mobile Computing, 2021.
 1. **Bin Gao**, Zhi Zhou, Fangming Liu, Fei Xu, "[Winning at the Starting Line: Joint Network Selection and Service Placement for Mobile Edge Computing](https://ieeexplore.ieee.org/abstract/document/8737543)", in the Proceedings of IEEE International Conference on Computer Communications (INFOCOM), Paris, France, 2019.
 
-
+Patents
+------
+1. **Bin Gao**, Pengfei Zuo, Xingkun Yang, Junbo Deng, "[Computing System, Multi-Turn Session Inference Method and Apparatus, and Compute Device Cluster](https://patents.google.com/patent/US20260397351A1/en)", US Patent Application US 2026/0397351 A1, 2026.
 
 
 Workshops and Posters
